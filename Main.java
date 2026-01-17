@@ -7,5 +7,5 @@ public class Main {
     public static void greet(String name) {
         System.out.println("Hello, " + name + "!");
     }
-    //feature A changes
+//Resolved Merge conflict between A and B
 }
